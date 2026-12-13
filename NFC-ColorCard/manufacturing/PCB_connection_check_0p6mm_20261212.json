@@ -1,0 +1,135 @@
+{
+  "pcb_backup": "PCB_connected_0p6mm_20261212.epro2",
+  "coil_segments": 25,
+  "coil_geometry_unchanged": true,
+  "vias": [
+    {
+      "partitionId": "",
+      "groupId": 0,
+      "netName": "ANT_B",
+      "ruleName": "",
+      "centerX": -5083.9764,
+      "centerY": -1960.8268,
+      "holeDiameter": 11.811,
+      "viaDiameter": 23.622,
+      "viaType": "NORMAL",
+      "topSolderExpansion": null,
+      "bottomSolderExpansion": null,
+      "locked": false,
+      "unusedInnerLayers": [],
+      "propagationDelay": 0
+    },
+    {
+      "partitionId": "",
+      "groupId": 0,
+      "netName": "ANT_B",
+      "ruleName": "",
+      "centerX": -4535.16,
+      "centerY": -1620,
+      "holeDiameter": 11.811,
+      "viaDiameter": 23.622,
+      "viaType": "NORMAL",
+      "topSolderExpansion": null,
+      "bottomSolderExpansion": null,
+      "locked": false,
+      "unusedInnerLayers": [],
+      "propagationDelay": 0
+    }
+  ],
+  "bridge": [
+    {
+      "partitionId": "",
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "width": 0.2,
+      "fillStyle": "SOLID",
+      "path": [
+        [
+          "R",
+          -4876.9291,
+          -1375.8268,
+          25.5906,
+          55.1181,
+          0,
+          0
+        ]
+      ],
+      "locked": false,
+      "zIndex": -1,
+      "isBridgingCopper": true,
+      "networkList": [
+        "ANT_B",
+        "ANT_A"
+      ],
+      "preNet": "",
+      "refs": null,
+      "specialColor": null
+    }
+  ],
+  "standalone_pads": 0,
+  "obsolete_bottom_polylines": 0,
+  "pad_nets": {
+    "1": "",
+    "2": "ANT_A",
+    "3": "ANT_B",
+    "4": "GND",
+    "5": "GND",
+    "6": "GND",
+    "7": "",
+    "8": "GND",
+    "9": ""
+  },
+  "ground_routes_unchanged": true,
+  "track_segments": 25,
+  "drc_ui": "0 issues, 126 checks, observed after 0.6 mm stack update in EDA this turn",
+  "notes": [
+    "RF tuning and physical NFC read/write testing remain required",
+    "Factory must confirm finished 0.6 mm PCB, thin-board SMT and final card thickness <=2 mm",
+    "Front/back PET nominal thickness revised to 0.125 mm each; supplier acceptance required",
+    "No order submitted by assistant"
+  ],
+  "gerber_physical_connectivity": {
+    "rf_pins_2_3_connected_through_coil": true,
+    "gnd_pins_4_5_6_8_connected": true,
+    "pins_1_7_9_isolated": true,
+    "copper_islands": 5,
+    "minimum_clearance_between_isolated_copper_mm": 0.21987,
+    "plated_vias": 2,
+    "drill_mm": 0.3,
+    "board_stack_nominal_mm": 0.6000242
+  },
+  "gerber_archive": "Gerber_NFC_prototype_0p6mm_20261212.zip",
+  "revision": "0.6 mm / lead-free OSP",
+  "checked_at_asia_shanghai": "2026-12-12T23:59:45+08:00",
+  "revision_checks": {
+    "only_native_geometry_independent_changes": [
+      "PCB DOCHEAD timestamp",
+      "FR4 dielectric thickness"
+    ],
+    "native_copper_pads_vias_outline_component_positions_rules_unchanged": true,
+    "gerber_used_manufacturing_commands_equal_to_previous": {
+      "Gerber_TopLayer.GTL": true,
+      "Gerber_BottomLayer.GBL": true,
+      "Gerber_TopSilkscreenLayer.GTO": true,
+      "Gerber_BottomSilkscreenLayer.GBO": true,
+      "Gerber_TopSolderMaskLayer.GTS": true,
+      "Gerber_BottomSolderMaskLayer.GBS": true,
+      "Gerber_TopPasteMaskLayer.GTP": true,
+      "Gerber_BoardOutlineLayer.GKO": true,
+      "Gerber_DocumentLayer.GDL": true,
+      "Gerber_DrillDrawingLayer.GDD": true,
+      "Drill_PTH_Through.DRL": true,
+      "Drill_PTH_Through_Via.DRL": true,
+      "FlyingProbeTesting.json": true,
+      "PCB下单必读.txt": true
+    },
+    "bom_and_cpl_unchanged": true,
+    "surface_finish_order_parameter": "Lead-free OSP",
+    "nominal_card_budget_mm": 1.8,
+    "specified_component_maxima_sum_mm": 1.98,
+    "thickness_and_RF_physically_validated": false,
+    "cloud_project_id": "2b4b4bd5bebd44c081045c81debe187f",
+    "pcb_uuid": "dcc69b56017be819"
+  }
+}

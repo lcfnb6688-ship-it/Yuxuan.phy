@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "project": "artifacts/color-0.6mm/PCB_color_0p6mm_generic.epro2",
+  "project_sha256": "74e6c6886070e7e1dfe3f2d50192a1961ce5ebdadde8aeeb50d4948071f8eee8",
+  "gerber": "artifacts/color-0.6mm/Gerber_NFC_color_0p6mm_generic.zip",
+  "gerber_sha256": "ea07e13d696a1993c43f6e775af7e74a5d4acad0b34de59477471bbf255016be",
+  "board_mm": [
+    80.0,
+    50.0
+  ],
+  "panel_mm": [
+    80.0,
+    74.0
+  ],
+  "layers": 2,
+  "pcb_thickness_mm": 0.6,
+  "color_files_native": true,
+  "personal_identifier_removed": true,
+  "bom_cpl_consistent": true,
+  "card_thickness_nominal_mm": 1.8,
+  "card_thickness_limit_mm": 1.98,
+  "rf_physically_validated": false,
+  "finishing_validated": false,
+  "order_submitted": false
+}

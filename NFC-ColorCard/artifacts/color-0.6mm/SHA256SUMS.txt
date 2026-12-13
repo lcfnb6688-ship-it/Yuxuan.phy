@@ -1,0 +1,2 @@
+ea07e13d696a1993c43f6e775af7e74a5d4acad0b34de59477471bbf255016be  Gerber_NFC_color_0p6mm_generic.zip
+74e6c6886070e7e1dfe3f2d50192a1961ce5ebdadde8aeeb50d4948071f8eee8  PCB_color_0p6mm_generic.epro2
